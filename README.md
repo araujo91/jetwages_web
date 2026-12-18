@@ -4,7 +4,7 @@ Static marketing and support pages for JetWages (GitHub Pages–style layout).
 
 ## Main files
 
-- **`index.html`** — Live marketing landing: hero, how it works, features, screenshots, privacy, FAQ, and App Store / Google Play badges. Uses real app screenshots from **`screenshots/MainPage/`** and **`graphics/Instructions/`**, plus app terminology (Pie View, Basic / Sector / Commission / Extras / Deductions). Store artwork is in **`graphics/badges/`**.
+- **`index.html`** — Live marketing landing: hero, how it works, features, screenshots, privacy, FAQ, and App Store / Google Play links. The top bar uses the Apple and Android marks in **`graphics/`**. The hero, closing section, and footer still use the badges in **`graphics/badges/`**. Screenshots come from **`screenshots/MainPage/`** and **`graphics/Instructions/`**. App terminology is Pie View, Basic / Sector / Commission / Extras / Deductions.
 - **`index.css`** — Stylesheet for the live landing page (extracted from the page; not inlined). Shares the site design tokens (light/dark).
 - **`fonts.css`** and **`fonts/`** — Self-hosted DM Sans and Space Grotesk (SIL Open Font License). The landing page, payslip cleaner, and share calculator load these instead of the Google Fonts stylesheet.
 - **`constants-init.js` / `constants.js`** — Site URLs, `data-const` link resolution, and the landing-page airline checker. Support levels live in `constants.js` (`airlineGroups`, `airlineCountrySupport`).
@@ -41,7 +41,9 @@ All page stylesheets (`index.css`, `instructions.css`, `licenses.css`, `privacy-
 
 ## Latest change
 
-- **Store listings:** the landing page and the share calculator no longer ask people to sign up. The header, hero, closing section, and footer use the App Store and Google Play badges (`graphics/badges/`). App Store: [apps.apple.com/gb/app/jetwages/id6748040428](https://apps.apple.com/gb/app/jetwages/id6748040428). Google Play: [play.google.com/store/apps/details?id=com.jetwages.app](https://play.google.com/store/apps/details?id=com.jetwages.app&hl=en_GB). The same addresses are `appStore` and `googlePlay` in `constants.js`.
+- **Top bar store marks:** the landing header links to the App Store and Google Play with `graphics/Apple_logo_black.svg` and `graphics/Android_robot.svg`. The black Apple mark is used because it reads on the white bar; in a dark theme it is drawn white. The grey Apple file is not used. Those pictures stay store links. Credit sits in the landing footer and on `licenses.html`: Apple logo, original Rob Janoff, public domain, via Wikimedia Commons; Android robot, Google Inc., CC BY 3.0, via Wikimedia Commons. The hero, closing section, footer badges, and share calculator still use `graphics/badges/`.
+
+- **Store listings:** the landing page and the share calculator no longer ask people to sign up. The hero, closing section, and footer use the App Store and Google Play badges (`graphics/badges/`). The top bar uses the Apple and Android marks described above. App Store: [apps.apple.com/gb/app/jetwages/id6748040428](https://apps.apple.com/gb/app/jetwages/id6748040428). Google Play: [play.google.com/store/apps/details?id=com.jetwages.app](https://play.google.com/store/apps/details?id=com.jetwages.app&hl=en_GB). The same addresses are `appStore` and `googlePlay` in `constants.js`.
 
 - **Phone layout:** on a narrow screen the top bar uses slightly smaller type, on the landing page and on the instructions page. The instructions section buttons collapse into an “On this page” menu so the guide stays on screen. Choosing a section still jumps to Start, Pay, Roster, A day, The month, Other crew, or Look after it, and the closed menu names the section in view.
 

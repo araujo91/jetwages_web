@@ -289,9 +289,9 @@ details p{padding-bottom:1.1rem; color:var(--muted); font-size:.95rem; max-width
 .store a:hover{transform:translateY(-1px); text-decoration:none}
 .store img{display:block; height:40px; width:auto}
 .store .store__play{height:60px}
-.store--nav{flex-wrap:nowrap; gap:0 .1rem}
-.store--nav img{height:32px}
-.store--nav .store__play{height:48px}
+.store--nav{flex-wrap:nowrap; gap:0 .15rem}
+.store--nav a{min-width:40px; min-height:40px; justify-content:center; padding:.3rem}
+.store--nav .store__mark{height:26px; width:auto}
 .store--theme .store__apple--white{display:none}
 .store--center img{height:44px}
 .store--center .store__play{height:66px}
@@ -304,6 +304,7 @@ footer{background:var(--panel); border-top:1px solid var(--border-muted); paddin
 .fgrid a:hover{color:var(--brand-2)}
 .fnote{color:var(--muted); font-size:.9rem; margin-top:1rem; max-width:34ch}
 .fbot{margin-top:2.5rem; padding-top:1.5rem; border-top:1px solid var(--border-muted); display:flex; flex-wrap:wrap; gap:1rem; justify-content:space-between; color:var(--muted); font-size:.85rem}
+.fcredit{flex:1 1 100%}
 
 
 .rv{opacity:0; transform:translateY(18px); transition:opacity .6s ease, transform .6s ease}
@@ -343,18 +344,18 @@ footer{background:var(--panel); border-top:1px solid var(--border-muted); paddin
 @media (prefers-color-scheme: dark){
   :root:not([data-theme="light"]) .store--theme .store__apple--black{display:none}
   :root:not([data-theme="light"]) .store--theme .store__apple--white{display:block}
+  :root:not([data-theme="light"]) .store--nav .store__apple{filter:brightness(0) invert(1)}
 }
 [data-theme="dark"] .store--theme .store__apple--black{display:none}
 [data-theme="dark"] .store--theme .store__apple--white{display:block}
+[data-theme="dark"] .store--nav .store__apple{filter:brightness(0) invert(1)}
 [data-theme="light"] .store--theme .store__apple--white{display:none}
 [data-theme="light"] .store--theme .store__apple--black{display:block}
 @media (max-width:720px){
-  .store--nav img{height:26px}
-  .store--nav .store__play{height:39px}
+  .store--nav .store__mark{height:22px}
 }
 @media (max-width:420px){
-  .store--nav img{height:24px}
-  .store--nav .store__play{height:36px}
+  .store--nav .store__mark{height:20px}
 }
 @media (prefers-reduced-motion:reduce){
   *{animation:none !important; transition:none !important}
