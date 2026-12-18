@@ -4,7 +4,7 @@ Static marketing and support pages for JetWages (GitHub Pages–style layout).
 
 ## Main files
 
-- **`index.html`** — Live marketing landing: hero, how it works, features, screenshots, privacy, FAQ, and signup CTAs. Uses real app screenshots from **`screenshots/MainPage/`** and **`graphics/Instructions/`**, plus app terminology (Pie View, Basic / Sector / Commission / Extras / Deductions).
+- **`index.html`** — Live marketing landing: hero, how it works, features, screenshots, privacy, FAQ, and App Store / Google Play badges. Uses real app screenshots from **`screenshots/MainPage/`** and **`graphics/Instructions/`**, plus app terminology (Pie View, Basic / Sector / Commission / Extras / Deductions). Store artwork is in **`graphics/badges/`**.
 - **`index.css`** — Stylesheet for the live landing page (extracted from the page; not inlined). Shares the site design tokens (light/dark).
 - **`fonts.css`** and **`fonts/`** — Self-hosted DM Sans and Space Grotesk (SIL Open Font License). The landing page, payslip cleaner, and share calculator load these instead of the Google Fonts stylesheet.
 - **`constants-init.js` / `constants.js`** — Site URLs, `data-const` link resolution, and the landing-page airline checker. Support levels live in `constants.js` (`airlineGroups`, `airlineCountrySupport`).
@@ -13,7 +13,7 @@ Static marketing and support pages for JetWages (GitHub Pages–style layout).
 - **`screenshots/MainPage/`** — Landing gallery images (welcome, calendar, stats, pie).
 - **`privacy-policy.html`**, **`terms.html`**, **`licenses.html`** — Supporting pages with their own CSS (`privacy-policy.css` is shared by privacy and terms; **`licenses.css`**) using the same design tokens.
 - **`incognito.html`** — Payslip cleaner for the airline form. The PDF stays in the browser. Typed personal values are replaced with placeholders, then the cleaned file is checked at `https://incognito.jetwages.com` (that check is not stored). If that check cannot be reached, the download stays off. Link: [jetwages.com/incognito.html](https://www.jetwages.com/incognito.html).
-- **`shares.html`** — Standalone share-scheme takeover calculator. A JetWages banner at the top and bottom links to [jetwages.com](https://www.jetwages.com/), with **Click to join** opening the same signup form as the landing page. Enter a monthly SAYE amount for SAYE24, SAYE25 and SAYE26, pick an expected Effective Date month, and enter a BAYE / Performance share count. SAYE is the Court Sanction exercise (the former Choice A). The estimated outcome for SAYE lists amount saved, cash for shares, cost of shares, profit on shares, savings returned, and compensation. BAYE / Performance is the share count × £7.15 and has no compensation line. The full calculation is one table: each SAYE scheme, then a BAYE / Performance column, then a total that includes that payout. Amounts stay in `localStorage` under `saye-calc-v3` (older saves were a list of monthly amounts; a new save also keeps the share count). Figures are before tax and assume every SAYE contribution was paid.
+- **`shares.html`** — Standalone share-scheme takeover calculator. A JetWages banner at the top and bottom links to [jetwages.com](https://www.jetwages.com/), with App Store and Google Play badges. Enter a monthly SAYE amount for SAYE24, SAYE25 and SAYE26, pick an expected Effective Date month, and enter a BAYE / Performance share count. SAYE is the Court Sanction exercise (the former Choice A). The estimated outcome for SAYE lists amount saved, cash for shares, cost of shares, profit on shares, savings returned, and compensation. BAYE / Performance is the share count × £7.15 and has no compensation line. The full calculation is one table: each SAYE scheme, then a BAYE / Performance column, then a total that includes that payout. Amounts stay in `localStorage` under `saye-calc-v3` (older saves were a list of monthly amounts; a new save also keeps the share count). Figures are before tax and assume every SAYE contribution was paid.
 - **`privacy-policy.md`** — Markdown source of the privacy & data policy (keep in step with the HTML).
 
 ## Archive (kept in git, not published)
@@ -41,6 +41,8 @@ All page stylesheets (`index.css`, `instructions.css`, `licenses.css`, `privacy-
 
 ## Latest change
 
+- **Store listings:** the landing page and the share calculator no longer ask people to sign up. The header, hero, closing section, and footer use the App Store and Google Play badges (`graphics/badges/`). App Store: [apps.apple.com/gb/app/jetwages/id6748040428](https://apps.apple.com/gb/app/jetwages/id6748040428). Google Play: [play.google.com/store/apps/details?id=com.jetwages.app](https://play.google.com/store/apps/details?id=com.jetwages.app&hl=en_GB). The same addresses are `appStore` and `googlePlay` in `constants.js`.
+
 - **Phone layout:** on a narrow screen the top bar uses slightly smaller type, on the landing page and on the instructions page. The instructions section buttons collapse into an “On this page” menu so the guide stays on screen. Choosing a section still jumps to Start, Pay, Roster, A day, The month, Other crew, or Look after it, and the closed menu names the section in view.
 
 - **Instructions:** the Fingerprint or Face ID block is removed. The section buttons are one size and stay under the header while the page scrolls, so a tap still jumps to Start, Pay, Roster, A day, The month, Other crew, or Look after it.
@@ -67,7 +69,7 @@ All page stylesheets (`index.css`, `instructions.css`, `licenses.css`, `privacy-
 
 - **Share scheme calculator** (`shares.html`): the extra-months question and the Choice B compensation rule are gone. Enter a BAYE / Performance share count instead. The two results are **SAYE** (exercise on Court Sanction, the former Choice A) and **BAYE / Performance** (shares × £7.15). Monthly SAYE amounts already saved under `saye-calc-v3` still load.
 
-- **Sharesave calculator** (`shares.html`): the script uses ordinary names (`monthlySavings`, `paymentsAtSanction`, `compensationMonths`). The SAYE sums are unchanged. Each banner still has **Click to join**.
+- **Sharesave calculator** (`shares.html`): the script uses ordinary names (`monthlySavings`, `paymentsAtSanction`, `compensationMonths`). The SAYE sums are unchanged. Each banner links to the App Store and Google Play.
 
 - **Airline checker:** The landing page asks for an airline, and for a base when that airline differs by country. It says whether support works, partly works, or is not available yet. An unsupported name opens the request form with the airline filled in. The list is in `constants.js`.
 

@@ -8,6 +8,8 @@ const JETWAGES_CONSTANTS = {
   website: 'https://www.jetwages.com/',
   unsubscribe: 'https://forms.gle/hCsRM63qbmw8vkt77',
   subscribe: 'https://forms.gle/ZkhTi6NesawTjP6Z8',
+  appStore: 'https://apps.apple.com/gb/app/jetwages/id6748040428',
+  googlePlay: 'https://play.google.com/store/apps/details?id=com.jetwages.app&hl=en_GB',
   feedback: 'https://forms.gle/E4qjpJhyLT2PMPe8A',
   airlineRequest: 'https://docs.google.com/forms/d/e/1FAIpQLScAcWgA_KKvXH2CI-DEN1z3xmbIHQARZOvBSw2sKX16zf7-PQ/viewform', 
   companyName: 'JetWages Ltd',
