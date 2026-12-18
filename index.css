@@ -282,19 +282,20 @@ details p{padding-bottom:1.1rem; color:var(--muted); font-size:.95rem; max-width
 .final h2{font-size:clamp(1.9rem,4vw,3rem); color:#fff}
 .final .sub{margin-inline:auto}
 .final__more{margin-top:1.5rem}
-.store{display:flex; flex-wrap:wrap; align-items:center; gap:.15rem .35rem}
-.store--center{justify-content:center; margin-top:1.8rem}
+.store{display:flex; flex-flow:row wrap; align-items:center; gap:.15rem .35rem; max-width:100%}
+.store--center{justify-content:center; width:100%; margin-top:1.8rem}
 .store--footer{margin-top:1.15rem}
-.store a{display:inline-flex; align-items:center; line-height:0; border-radius:7px}
+.store a{display:inline-flex; flex:0 0 auto; align-items:center; line-height:0; border-radius:7px; max-width:none}
 .store a:hover{transform:translateY(-1px); text-decoration:none}
-.store img{display:block; height:40px; width:auto}
-.store .store__play{height:60px}
-.store--nav{flex-wrap:nowrap; gap:0 .15rem}
+.store img{display:block; width:120px; height:40px; max-width:none}
+.store .store__play{width:155px; height:60px}
+.store--nav{flex-wrap:nowrap; gap:0 .15rem; width:auto}
 .store--nav a{min-width:40px; min-height:40px; justify-content:center; padding:.3rem}
-.store--nav .store__mark{height:26px; width:auto}
+.store--nav .store__apple{width:21px; height:26px}
+.store--nav .store__android{width:22px; height:26px}
 .store--theme .store__apple--white{display:none}
-.store--center img{height:44px}
-.store--center .store__play{height:66px}
+.store--center img{width:132px; height:44px}
+.store--center .store__play{width:171px; height:66px}
 
 footer{background:var(--panel); border-top:1px solid var(--border-muted); padding:3rem 0 2rem}
 .fgrid{display:grid; grid-template-columns:1.6fr repeat(3,1fr); gap:2rem}
@@ -351,11 +352,17 @@ footer{background:var(--panel); border-top:1px solid var(--border-muted); paddin
 [data-theme="dark"] .store--nav .store__apple{filter:brightness(0) invert(1)}
 [data-theme="light"] .store--theme .store__apple--white{display:none}
 [data-theme="light"] .store--theme .store__apple--black{display:block}
+@media (max-width:960px){
+  .hero__cta{justify-content:center}
+  .hero__cta .store{justify-content:center; width:100%}
+}
 @media (max-width:720px){
-  .store--nav .store__mark{height:22px}
+  .store--nav .store__apple{width:18px; height:22px}
+  .store--nav .store__android{width:19px; height:22px}
 }
 @media (max-width:420px){
-  .store--nav .store__mark{height:20px}
+  .store--nav .store__apple{width:16px; height:20px}
+  .store--nav .store__android{width:17px; height:20px}
 }
 @media (prefers-reduced-motion:reduce){
   *{animation:none !important; transition:none !important}
